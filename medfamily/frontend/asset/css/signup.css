@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary: #4a4aa8;
+    --secondary: #8f8ce7;
+    --background: #f3f2ff;
+    --text-dark: #2c2c2c;
+    --text-light: #777;
+    --card-bg: #ffffff;
+}
+body{
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, var(--background), #ffffff);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    width: 100%;
+    padding: 20px;
+}
+.signup-card {
+    max-width: 420px;
+    margin: auto;
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 40px 35px;
+    box-shadow: 0 20px 40px rgba(74, 74, 168, 0.15);
+    animation: fadeIn o.6s ease;
+}
+.header{
+    text-align: center;
+    margin-bottom: 30px;   
+}
+.header h1 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.header p {
+    color: var(--text-light);
+    font-size: 15px;
+}
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.input-group {
+display: flex;
+flex-direction: column;
+}
+.input-group label {
+    font-size: 14px;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+.input-group input {
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1.5px solid #ddd;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+.input-group input:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 74, 168, 0.15); 
+}
+.btn-primary {
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(74,74,168,0.3);
+}
+.footer {
+    margin-top: 25px;
+    text-align: center;
+}
+.footer p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+.footer a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 480px) {
+    .signup-card {
+        padding: 30px 25px;
+    }
+}
